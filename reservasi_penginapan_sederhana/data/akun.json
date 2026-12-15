@@ -1,0 +1,20 @@
+[
+    {
+        "id_akun": "AKN-001",
+        "nama": "Administrator",
+        "username": "admin",
+        "peran": "ADMIN",
+        "id_tamu": "",
+        "salt": "7ec7a5a1b87a913a12ad208ce5df388e",
+        "hash_sandi": "f26aecd92a62e437636cca93ffc3830d4c87ba7df5071d81e1ad77749984cb20"
+    },
+    {
+        "id_akun": "AKN-002",
+        "nama": "Budi",
+        "username": "budi",
+        "peran": "PENGGUNA",
+        "id_tamu": "TMU-001",
+        "salt": "7baf931468e647d5eb8f50c023c435bc",
+        "hash_sandi": "2fbdfc4f9acd3fa77768d4a5bfca50f136f6e92690e9c09c7a6fd31065646327"
+    }
+]

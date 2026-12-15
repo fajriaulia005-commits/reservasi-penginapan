@@ -1,0 +1,12 @@
+[
+    {
+        "id_reservasi": "RSV-001",
+        "id_tamu": "TMU-001",
+        "nomor_kamar": "201",
+        "tgl_checkin": "2027-01-15",
+        "tgl_checkout": "2027-01-18",
+        "total_biaya": 1350000,
+        "status": "SELESAI",
+        "metode_pembayaran": "TUNAI"
+    }
+]
